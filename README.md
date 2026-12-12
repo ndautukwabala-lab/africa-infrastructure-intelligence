@@ -1,5 +1,7 @@
 # Africa Electricity Access | 2024
 
+**[View the live interactive dashboard](https://ndautukwabala-lab.github.io/africa-infrastructure-intelligence/docs/)** to explore 54 countries, switch between access rates and estimated populations without electricity, and see the Zambia comparison.
+
 In Zambia, **31.3% of the rural population** had access to electricity in 2024, compared with **80.3% of the urban population**. That is a **49.0 percentage-point gap** behind a national access rate of **53.6%**.
 
 ![Zambia electricity access in 2024: 31.3% rural, 80.3% urban, a gap of 49.0 percentage points.](zambia-electricity-access-2024.png)
