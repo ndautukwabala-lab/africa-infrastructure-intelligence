@@ -8,6 +8,8 @@ In Zambia, **31.3% of the rural population** had access to electricity in 2024, 
 
 ## More portfolio projects
 
+**New decision tools:** [Power reliability appraisal](https://ndautukwabala-lab.github.io/africa-infrastructure-intelligence/projects/zambia-macro-monitor/power-reliability.html) · [Training slot planner](https://ndautukwabala-lab.github.io/africa-infrastructure-intelligence/projects/workforce-training-assurance/planner.html).
+
 - **[Zambia Macro Monitor](https://ndautukwabala-lab.github.io/africa-infrastructure-intelligence/projects/zambia-macro-monitor/)** · [Python and methodology](projects/zambia-macro-monitor/) · Compare growth, inflation and fixed investment with four selected regional peers.
 - **[Workforce Training Assurance](https://ndautukwabala-lab.github.io/africa-infrastructure-intelligence/projects/workforce-training-assurance/)** · [SQL and validation](projects/workforce-training-assurance/) · Find missing, expired and soon-to-expire training in a fictional workforce.
 

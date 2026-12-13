@@ -1,5 +1,7 @@
 # Workforce Training Assurance
 
+**Decision lab:** [Training slot planner](https://ndautukwabala-lab.github.io/africa-infrastructure-intelligence/projects/workforce-training-assurance/planner.html) · [Methods and findings](ACTION-PLAYBOOK.md). With ten provisional seats per team, 13 expired or missing requirements still wait.
+
 [**Open the interactive case study**](https://ndautukwabala-lab.github.io/africa-infrastructure-intelligence/projects/workforce-training-assurance/)
 
 **Question:** Which people or teams have required training gaps that a report based only on existing records would miss?

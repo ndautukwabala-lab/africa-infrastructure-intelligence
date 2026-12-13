@@ -1,0 +1,82 @@
+id,team,role,skill,issued_on,expires_on,status,team_rank,proposed_action
+DEMO-010,Field Operations,Operator,Equipment Safety,2026-06-01,2026-09-14,Expired,1,Schedule reassessment
+DEMO-102,Field Operations,Supervisor,First Aid,2026-06-01,2026-09-20,Expired,2,Schedule reassessment
+DEMO-056,Field Operations,Technician,Electrical Isolation,2026-06-01,2026-10-25,Expired,3,Schedule reassessment
+DEMO-065,Field Operations,Technician,Electrical Isolation,2026-06-01,2026-10-27,Expired,4,Schedule reassessment
+DEMO-084,Field Operations,Supervisor,First Aid,2026-06-01,2026-10-29,Expired,5,Schedule reassessment
+DEMO-046,Field Operations,Operator,First Aid,2026-06-01,2026-10-30,Expired,6,Schedule reassessment
+DEMO-012,Field Operations,Supervisor,Incident Reporting,2026-06-01,2026-11-10,Expired,7,Schedule reassessment
+DEMO-001,Field Operations,Operator,Equipment Safety,,,Missing,8,"Verify evidence, then schedule if needed"
+DEMO-010,Field Operations,Operator,First Aid,,,Missing,9,"Verify evidence, then schedule if needed"
+DEMO-092,Field Operations,Technician,Electrical Isolation,,,Missing,10,"Verify evidence, then schedule if needed"
+DEMO-092,Field Operations,Technician,First Aid,,,Missing,11,"Verify evidence, then schedule if needed"
+DEMO-110,Field Operations,Technician,Electrical Isolation,,,Missing,12,"Verify evidence, then schedule if needed"
+DEMO-001,Field Operations,Operator,First Aid,2026-01-01,2026-11-30,Due in 30 days,13,Schedule renewal
+DEMO-055,Field Operations,Operator,First Aid,2026-06-01,2026-12-02,Due in 30 days,14,Schedule renewal
+DEMO-019,Field Operations,Operator,Equipment Safety,2026-06-01,2026-12-04,Due in 30 days,15,Schedule renewal
+DEMO-064,Field Operations,Operator,First Aid,2026-06-01,2026-12-05,Due in 30 days,16,Schedule renewal
+DEMO-039,Field Operations,Supervisor,First Aid,2026-06-01,2026-12-08,Due in 30 days,17,Schedule renewal
+DEMO-093,Field Operations,Supervisor,Incident Reporting,2026-06-01,2026-12-12,Due in 30 days,18,Schedule renewal
+DEMO-012,Field Operations,Supervisor,First Aid,2026-06-01,2026-12-14,Due in 30 days,19,Schedule renewal
+DEMO-091,Field Operations,Operator,First Aid,2026-06-01,2026-12-14,Due in 30 days,20,Schedule renewal
+DEMO-101,Field Operations,Technician,Electrical Isolation,2026-06-01,2026-12-14,Due in 30 days,21,Schedule renewal
+DEMO-028,Field Operations,Operator,First Aid,2026-06-01,2026-12-17,Due in 30 days,22,Schedule renewal
+DEMO-066,Field Operations,Supervisor,Incident Reporting,2026-06-01,2026-12-19,Due in 30 days,23,Schedule renewal
+DEMO-075,Field Operations,Supervisor,Incident Reporting,2026-06-01,2026-12-19,Due in 30 days,24,Schedule renewal
+DEMO-111,Field Operations,Supervisor,First Aid,2026-06-01,2026-12-19,Due in 30 days,25,Schedule renewal
+DEMO-020,Field Operations,Technician,First Aid,2026-06-01,2026-12-20,Due in 30 days,26,Schedule renewal
+DEMO-101,Field Operations,Technician,First Aid,2026-06-01,2026-12-22,Due in 30 days,27,Schedule renewal
+DEMO-057,Field Operations,Supervisor,Incident Reporting,2026-06-01,2026-12-23,Due in 30 days,28,Schedule renewal
+DEMO-082,Field Operations,Operator,First Aid,2026-06-01,2026-12-23,Due in 30 days,29,Schedule renewal
+DEMO-030,Field Operations,Supervisor,First Aid,2026-06-01,2026-12-29,Due in 30 days,30,Schedule renewal
+DEMO-097,Logistics,Operator,Equipment Safety,2026-06-01,2026-09-21,Expired,1,Schedule reassessment
+DEMO-116,Logistics,Technician,Electrical Isolation,2026-06-01,2026-09-22,Expired,2,Schedule reassessment
+DEMO-072,Logistics,Supervisor,Incident Reporting,2026-06-01,2026-10-04,Expired,3,Schedule reassessment
+DEMO-080,Logistics,Technician,Electrical Isolation,2026-06-01,2026-10-06,Expired,4,Schedule reassessment
+DEMO-062,Logistics,Technician,Electrical Isolation,2026-06-01,2026-10-14,Expired,5,Schedule reassessment
+DEMO-080,Logistics,Technician,First Aid,2026-06-01,2026-10-30,Expired,6,Schedule reassessment
+DEMO-017,Logistics,Technician,First Aid,2026-06-01,2026-11-09,Expired,7,Schedule reassessment
+DEMO-098,Logistics,Technician,First Aid,2026-06-01,2026-11-18,Expired,8,Schedule reassessment
+DEMO-034,Logistics,Operator,First Aid,2026-06-01,2026-11-21,Expired,9,Schedule reassessment
+DEMO-009,Logistics,Supervisor,First Aid,,,Missing,10,"Verify evidence, then schedule if needed"
+DEMO-016,Logistics,Operator,First Aid,,,Missing,11,"Verify evidence, then schedule if needed"
+DEMO-018,Logistics,Supervisor,Incident Reporting,,,Missing,12,"Verify evidence, then schedule if needed"
+DEMO-052,Logistics,Operator,Equipment Safety,,,Missing,13,"Verify evidence, then schedule if needed"
+DEMO-053,Logistics,Technician,Electrical Isolation,,,Missing,14,"Verify evidence, then schedule if needed"
+DEMO-088,Logistics,Operator,First Aid,,,Missing,15,"Verify evidence, then schedule if needed"
+DEMO-107,Logistics,Technician,Electrical Isolation,,,Missing,16,"Verify evidence, then schedule if needed"
+DEMO-063,Logistics,Supervisor,Incident Reporting,2026-06-01,2026-12-02,Due in 30 days,17,Schedule renewal
+DEMO-007,Logistics,Operator,Equipment Safety,2026-06-01,2026-12-10,Due in 30 days,18,Schedule renewal
+DEMO-116,Logistics,Technician,First Aid,2026-06-01,2026-12-10,Due in 30 days,19,Schedule renewal
+DEMO-045,Logistics,Supervisor,Incident Reporting,2026-06-01,2026-12-11,Due in 30 days,20,Schedule renewal
+DEMO-108,Logistics,Supervisor,Incident Reporting,2026-06-01,2026-12-11,Due in 30 days,21,Schedule renewal
+DEMO-099,Logistics,Supervisor,First Aid,2026-06-01,2026-12-13,Due in 30 days,22,Schedule renewal
+DEMO-071,Logistics,Technician,First Aid,2026-06-01,2026-12-14,Due in 30 days,23,Schedule renewal
+DEMO-016,Logistics,Operator,Equipment Safety,2026-06-01,2026-12-21,Due in 30 days,24,Schedule renewal
+DEMO-025,Logistics,Operator,First Aid,2026-06-01,2026-12-22,Due in 30 days,25,Schedule renewal
+DEMO-107,Logistics,Technician,First Aid,2026-06-01,2026-12-22,Due in 30 days,26,Schedule renewal
+DEMO-079,Logistics,Operator,First Aid,2026-06-01,2026-12-23,Due in 30 days,27,Schedule renewal
+DEMO-059,Maintenance,Technician,Electrical Isolation,2026-06-01,2026-09-29,Expired,1,Schedule reassessment
+DEMO-078,Maintenance,Supervisor,Incident Reporting,2026-06-01,2026-10-01,Expired,2,Schedule reassessment
+DEMO-042,Maintenance,Supervisor,First Aid,2026-06-01,2026-10-10,Expired,3,Schedule reassessment
+DEMO-024,Maintenance,Supervisor,First Aid,2026-06-01,2026-10-15,Expired,4,Schedule reassessment
+DEMO-060,Maintenance,Supervisor,First Aid,2026-06-01,2026-10-20,Expired,5,Schedule reassessment
+DEMO-014,Maintenance,Technician,First Aid,2026-06-01,2026-10-30,Expired,6,Schedule reassessment
+DEMO-024,Maintenance,Supervisor,Incident Reporting,2026-06-01,2026-11-05,Expired,7,Schedule reassessment
+DEMO-058,Maintenance,Operator,First Aid,2026-06-01,2026-11-20,Expired,8,Schedule reassessment
+DEMO-085,Maintenance,Operator,Equipment Safety,2026-06-01,2026-11-29,Expired,9,Schedule reassessment
+DEMO-013,Maintenance,Operator,First Aid,,,Missing,10,"Verify evidence, then schedule if needed"
+DEMO-040,Maintenance,Operator,Equipment Safety,,,Missing,11,"Verify evidence, then schedule if needed"
+DEMO-041,Maintenance,Technician,First Aid,,,Missing,12,"Verify evidence, then schedule if needed"
+DEMO-076,Maintenance,Operator,First Aid,,,Missing,13,"Verify evidence, then schedule if needed"
+DEMO-105,Maintenance,Supervisor,Incident Reporting,,,Missing,14,"Verify evidence, then schedule if needed"
+DEMO-113,Maintenance,Technician,First Aid,,,Missing,15,"Verify evidence, then schedule if needed"
+DEMO-032,Maintenance,Technician,Electrical Isolation,2026-06-01,2026-12-02,Due in 30 days,16,Schedule renewal
+DEMO-040,Maintenance,Operator,First Aid,2026-06-01,2026-12-02,Due in 30 days,17,Schedule renewal
+DEMO-023,Maintenance,Technician,Electrical Isolation,2026-06-01,2026-12-04,Due in 30 days,18,Schedule renewal
+DEMO-005,Maintenance,Technician,Electrical Isolation,2026-06-01,2026-12-07,Due in 30 days,19,Schedule renewal
+DEMO-078,Maintenance,Supervisor,First Aid,2026-06-01,2026-12-15,Due in 30 days,20,Schedule renewal
+DEMO-096,Maintenance,Supervisor,Incident Reporting,2026-06-01,2026-12-16,Due in 30 days,21,Schedule renewal
+DEMO-077,Maintenance,Technician,First Aid,2026-06-01,2026-12-20,Due in 30 days,22,Schedule renewal
+DEMO-015,Maintenance,Supervisor,First Aid,2026-06-01,2026-12-28,Due in 30 days,23,Schedule renewal
+DEMO-022,Maintenance,Operator,First Aid,2026-06-01,2026-12-28,Due in 30 days,24,Schedule renewal

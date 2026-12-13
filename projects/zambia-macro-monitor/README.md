@@ -1,5 +1,7 @@
 # Zambia Macro Monitor
 
+**Decision lab:** [Power reliability appraisal](https://ndautukwabala-lab.github.io/africa-infrastructure-intelligence/projects/zambia-macro-monitor/power-reliability.html) · [Methods and findings](DECISION-MEMO.md). A positive base case is not enough: lower delivered energy pushes the illustrative economic NPV below zero.
+
 [**Open the interactive monitor**](https://ndautukwabala-lab.github.io/africa-infrastructure-intelligence/projects/zambia-macro-monitor/)
 
 **Question:** Did Zambia’s real growth, consumer price inflation and fixed investment move together relative to selected regional peers?
