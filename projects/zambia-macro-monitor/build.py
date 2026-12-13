@@ -5,13 +5,13 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).resolve().parent
 SERIES = {"growth":"NY.GDP.MKTP.KD.ZG","inflation":"FP.CPI.TOTL.ZG","investment":"NE.GDI.FTOT.ZS"}
 COUNTRIES = ("ZMB","BWA","NAM","TZA","ZAF")
-YEARS = range(2015, 2025)
+YEARS = range(2015, 2026)
 
 def assemble(fetch):
     rows = {(c,y):{"country":c,"year":y} for c in COUNTRIES for y in YEARS}
     metadata = {}
     for key, indicator in SERIES.items():
-        query = f"https://api.worldbank.org/v2/country/{';'.join(COUNTRIES)}/indicator/{indicator}?date=2015:2024&format=json&per_page=100"
+        query = f"https://api.worldbank.org/v2/country/{';'.join(COUNTRIES)}/indicator/{indicator}?date=2015:2025&format=json&per_page=100"
         info, values = fetch(query)
         metadata[key] = {"indicator":indicator,"url":query,"source_updated":info.get("lastupdated")}
         pairs = set()
@@ -40,7 +40,7 @@ if __name__ == "__main__":
     data = assemble(fetch)
     write(data)
     for key in SERIES:
-        vals = {r["country"]:r[key] for r in data["rows"] if r["year"]==2024}
+        vals = {r["country"]:r[key] for r in data["rows"] if r["year"]==max(YEARS)}
         peers = [v for c,v in vals.items() if c!="ZMB" and v is not None]
         print(key, vals, "peer median", statistics.median(peers) if peers else None)
     print("Null cells:",sum(r[k] is None for r in data["rows"] for k in SERIES))
