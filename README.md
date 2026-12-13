@@ -13,7 +13,11 @@ In Zambia, **31.3% of the rural population** had access to electricity in 2024, 
 - **[Zambia Macro Monitor](https://ndautukwabala-lab.github.io/africa-infrastructure-intelligence/projects/zambia-macro-monitor/)** · [Python and methodology](projects/zambia-macro-monitor/) · Compare growth, inflation and fixed investment with four selected regional peers.
 - **[Workforce Training Assurance](https://ndautukwabala-lab.github.io/africa-infrastructure-intelligence/projects/workforce-training-assurance/)** · [SQL and validation](projects/workforce-training-assurance/) · Find missing, expired and soon-to-expire training in a fictional workforce.
 
-[Open the three-project portfolio](https://ndautukwabala-lab.github.io/africa-infrastructure-intelligence/projects/).
+- **[Impact Evaluation](https://ndautukwabala-lab.github.io/africa-infrastructure-intelligence/projects/impact-evaluation/)** · [Source](https://github.com/ndautukwabala-lab/impact-evaluation-sample-kwabala) · Trace the simulated trial from sample checks to a cluster-adjusted treatment estimate.
+- **[Energy Data Engineering](https://ndautukwabala-lab.github.io/africa-infrastructure-intelligence/projects/energy-data-engineering/)** · [Source](https://github.com/ndautukwabala-lab/energy-data-engineering) · See what passes, fails or needs review as energy data moves through an ETL pipeline.
+- **[Chest X-ray Classification](https://ndautukwabala-lab.github.io/africa-infrastructure-intelligence/projects/xray-classification/)** · [Source](https://github.com/ndautukwabala-lab/Convolution-Neural-Networks-Pnemonia-Dectection-) · Explore recorded notebook metrics and the limits of a single test split.
+
+[Open the six-project portfolio](https://ndautukwabala-lab.github.io/africa-infrastructure-intelligence/projects/).
 
 ## What the notebook shows
 
