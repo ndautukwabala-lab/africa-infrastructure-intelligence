@@ -6,6 +6,13 @@ In Zambia, **31.3% of the rural population** had access to electricity in 2024, 
 
 ![Zambia electricity access in 2024: 31.3% rural, 80.3% urban, a gap of 49.0 percentage points.](zambia-electricity-access-2024.png)
 
+## More portfolio projects
+
+- **[Zambia Macro Monitor](https://ndautukwabala-lab.github.io/africa-infrastructure-intelligence/projects/zambia-macro-monitor/)** · [Python and methodology](projects/zambia-macro-monitor/) · Compare growth, inflation and fixed investment with four selected regional peers.
+- **[Workforce Training Assurance](https://ndautukwabala-lab.github.io/africa-infrastructure-intelligence/projects/workforce-training-assurance/)** · [SQL and validation](projects/workforce-training-assurance/) · Find missing, expired and soon-to-expire training in a fictional workforce.
+
+[Open the three-project portfolio](https://ndautukwabala-lab.github.io/africa-infrastructure-intelligence/projects/).
+
 ## What the notebook shows
 
 - **Africa map:** National electricity-access rates across 54 African UN member countries.
@@ -29,3 +36,4 @@ The static chart uses separate World Bank [rural](https://data.worldbank.org/ind
 ## Limitations
 
 Access rates do not measure reliability or affordability. Estimates derived from rounded rates are approximate. The analysis describes where access gaps are large; identifying suitable interventions would require more local data.
+
